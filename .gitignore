@@ -1,0 +1,17 @@
+.hunter-tools/
+.hunter-cache/
+.env
+.env.*
+!.env.example
+node_modules/
+.expo/
+dist/
+android/
+ios/
+*.apk
+*.jks
+*.keystore
+.venv/
+__pycache__/
+*.py[cod]
+
